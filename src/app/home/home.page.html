@@ -1,0 +1,49 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Cartão de Identificação</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-label position="floating">Nome Completo</ion-label>
+    <ion-input [(ngModel)]="nome"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Turma</ion-label>
+    <ion-input [(ngModel)]="turma"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Unidade</ion-label>
+    <ion-input [(ngModel)]="unidade"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Turno</ion-label>
+    <ion-input [(ngModel)]="turno"></ion-input>
+  </ion-item>
+
+  <br>
+
+  <img [src]="foto || 'assets/foto.png'" width="150">
+
+<br><br>
+
+<input type="file" (change)="carregarFoto($event)">
+
+  <br><br>
+
+  <ion-button expand="full" (click)="salvarDados()">
+    Salvar
+  </ion-button>
+
+  <br>
+
+  <ion-button expand="full" routerLink="/sobre">
+  Ir para Sobre
+</ion-button>
+
+</ion-content>

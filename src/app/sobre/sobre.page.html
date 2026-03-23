@@ -1,0 +1,26 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Sobre</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <h2>Sobre mim</h2>
+
+  <p>
+    Olá! Meu nome é {{ nome }}.
+    Sou aluno da turma {{ turma }} da unidade {{ unidade }}, no turno {{ turno }}.
+  </p>
+
+  <br>
+
+  <img [src]="foto || 'assets/foto.png'" width="150" style="border-radius: 50%;">
+
+  <br><br>
+
+  <ion-button expand="full" routerLink="/">
+    Voltar
+  </ion-button>
+
+</ion-content>
